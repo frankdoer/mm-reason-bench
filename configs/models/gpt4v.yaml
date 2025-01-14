@@ -1,0 +1,9 @@
+model:
+  type: api
+  name: gpt-4-vision-preview
+  provider: openai
+  api_key_env: OPENAI_API_KEY
+  max_tokens: 1024
+  temperature: 0.0
+  supports_audio: false
+  supports_image: true

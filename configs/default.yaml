@@ -1,0 +1,26 @@
+experiment:
+  name: mmreason_eval
+  output_dir: ./outputs
+  seed: 42
+
+dataset:
+  name: mmreason
+  split: test
+  max_samples: null
+  modalities:
+    - image
+    - audio
+    - text
+
+evaluation:
+  batch_size: 8
+  num_workers: 4
+  metrics:
+    - accuracy
+    - multimodal_gain
+    - reasoning_depth
+  save_predictions: true
+
+model:
+  type: api  # api or local
+  config: null
