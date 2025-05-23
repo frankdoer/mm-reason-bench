@@ -1,0 +1,10 @@
+model:
+  type: local
+  name: Qwen/Qwen2-VL-7B-Instruct
+  provider: huggingface
+  max_tokens: 512
+  dtype: float16
+  trust_remote_code: true
+  supports_audio: false
+  supports_image: true
+  device: cuda

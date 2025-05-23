@@ -1,0 +1,10 @@
+model:
+  type: local
+  name: OpenGVLab/InternVL2-8B
+  provider: huggingface
+  max_tokens: 512
+  dtype: bfloat16
+  trust_remote_code: true
+  supports_audio: false
+  supports_image: true
+  device: cuda
