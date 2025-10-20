@@ -114,7 +114,7 @@ Adding a new model: implement `BaseModel` interface or add a YAML config for API
 | Qwen2-VL-7B | 51.3% | +12.1% | 14.6% | 2.9 |
 | InternVL2-8B | 48.9% | +10.7% | 13.8% | 2.6 |
 
-*Results on the validation split. Full benchmark numbers coming soon.*
+*Results on the validation split (n=500). Full benchmark numbers coming soon.*
 
 ## Project Structure
 
